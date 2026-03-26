@@ -1,0 +1,20 @@
+.section {
+  padding: 5rem 1.5rem;
+  opacity: 0;
+  transform: translateY(30px);
+  transition: opacity 0.8s ease, transform 0.8s ease;
+}
+
+.section.visible {
+  opacity: 1;
+  transform: translateY(0);
+}
+
+.section.dark {
+  background: rgba(0, 0, 0, 0.15);
+}
+
+.container {
+  max-width: 900px;
+  margin: 0 auto;
+}

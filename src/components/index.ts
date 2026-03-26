@@ -1,0 +1,12 @@
+export { default as Header } from "./Header";
+export { default as Hero } from "./Hero";
+export { default as Skills } from "./Skills";
+export { default as Experience } from "./Experience";
+export { default as Projects } from "./Projects";
+export { default as Education } from "./Education";
+export { default as Contact } from "./Contact";
+export { default as Footer } from "./Footer";
+export { default as Section } from "./Section";
+export { default as SectionHeading } from "./SectionHeading";
+export { default as SkillCategory } from "./SkillCategory";
+export { default as TimelineItem } from "./TimelineItem";
