@@ -8,6 +8,12 @@ export function useScrollSpy(sectionIds: string[], offset: number = 100): string
   useEffect(() => {
     const handleScroll = () => {
       const scrollY = window.scrollY + offset;
+      const atBottom = window.innerHeight + window.scrollY >= document.documentElement.scrollHeight - 50;
+
+      if (atBottom && sectionIds.length > 0) {
+        setActiveId(sectionIds[sectionIds.length - 1]);
+        return;
+      }
 
       for (let i = sectionIds.length - 1; i >= 0; i--) {
         const element = document.getElementById(sectionIds[i]);

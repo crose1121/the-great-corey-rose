@@ -11,8 +11,8 @@ const NAV_ITEMS: NavItem[] = [
   { label: "Experience", href: "#experience" },
   { label: "Projects", href: "#projects" },
   { label: "Education", href: "#education" },
-  { label: "Resume", href: "/resume.pdf", isExternal: true },
   { label: "Contact", href: "#contact" },
+  { label: "Resume", href: "/resume.pdf", isExternal: true },
 ];
 
 const SECTION_IDS = ["about", "skills", "experience", "projects", "education", "contact"];
